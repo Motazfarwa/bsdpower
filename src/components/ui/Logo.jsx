@@ -1,5 +1,5 @@
 /**
- * Logo HYBRVOLT.
+ * Logo BSDepower.
  * Monogramme : un « H » dont la barre centrale devient un éclair, dans un carré à coin coupé
  * (rappel des étiquettes « haute tension »). Mot-symbole en capitales condensées,
  * « VOLT » en orange signal.
@@ -16,7 +16,7 @@ export function Mark({ size = 36, dark = false }) {
 export default function Logo({ dark = false, height = 34 }) {
   const ink = dark ? '#ffffff' : '#15171a';
   return (
-    <span style={{ display: 'inline-flex', alignItems: 'center', gap: 10 }} aria-label="HYBRVOLT" role="img">
+    <span style={{ display: 'inline-flex', alignItems: 'center', gap: 10 }} aria-label="BsdEpower" role="img">
       <Mark size={height} dark={dark} />
       <svg height={height * 0.62} viewBox="0 0 132 26" aria-hidden="true" style={{ width: 'auto', overflow: 'visible' }}>
         <text
