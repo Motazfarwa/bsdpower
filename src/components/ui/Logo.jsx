@@ -18,14 +18,14 @@ export default function Logo({ dark = false, height = 34 }) {
   return (
     <span style={{ display: 'inline-flex', alignItems: 'center', gap: 10 }} aria-label="BsdEpower" role="img">
       <Mark size={height} dark={dark} />
-      <svg height={height * 0.62} viewBox="0 0 132 26" aria-hidden="true" style={{ width: 'auto', overflow: 'visible' }}>
+      <svg height={height * 0.62} viewBox="0 0 150 26" aria-hidden="true" style={{ width: 'auto', overflow: 'visible' }}>
         <text
           x="0"
           y="22"
           style={{ fontFamily: "'Archivo Variable', 'Arial Narrow', Arial, sans-serif", fontStretch: '72%', fontWeight: 900, fontSize: 28, letterSpacing: '0.01em' }}
           fill={ink}
         >
-          HYBR<tspan fill="#ff5a1f">VOLT</tspan>
+         BSDE<tspan fill="#ff5a1f">POWER</tspan>
         </text>
       </svg>
     </span>
