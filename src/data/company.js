@@ -5,8 +5,8 @@
 const envUrl = typeof import.meta !== 'undefined' && import.meta.env ? import.meta.env.VITE_SITE_URL : '';
 
 export const COMPANY = {
-  name: 'HYBRVOLT',
-  url: (envUrl || 'https://www.hybrvolt.fr').replace(/\/$/, ''), // domaine À CONFIRMER
+  name: 'BsdEpower',
+  url: (envUrl || 'https://bsdepower.com').replace(/\/$/, ''), // domaine À CONFIRMER
   baseline: 'Batteries hybrides : vente, réparation, remplacement',
   area: 'France métropolitaine',
 
