@@ -46,7 +46,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="wrap foot__bottom">
-        <span>© {new Date().getFullYear()} HYBRVOLT · Les marques automobiles citées appartiennent à leurs propriétaires et servent uniquement à identifier les véhicules.</span>
+        <span>© {new Date().getFullYear()} BsdEpower · Les marques automobiles citées appartiennent à leurs propriétaires et servent uniquement à identifier les véhicules.</span>
         <span>
           <Link to="/mentions-legales/">Mentions légales</Link> · <Link to="/confidentialite/">Confidentialité</Link> · <Link to="/cgv/">CGV</Link>
         </span>
