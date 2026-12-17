@@ -32,7 +32,7 @@ export default function FinderBar({ title = 'Trouver ma batterie', presetMaker =
       <div className="wrap">
         <form className="finder-bar__inner" onSubmit={submit}>
           <p className="finder-bar__title">
-            <small>Étape 1 · 3 champs</small>
+            <small>Résultat immédiat</small>
             {title}
           </p>
           <label htmlFor={`${id}-mk`}>
