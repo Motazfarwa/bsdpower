@@ -30,7 +30,7 @@ export default function Replacement() {
         trail={TRAIL}
         kicker="Fourniture + pose"
         title="Remplacer et installer votre batterie"
-        intro="Quand la réparation n’est plus pertinente, HYBRVOLT fournit un pack neuf ou reconditionné et le fait installer par un technicien habilité, mise en service comprise."
+        intro="Quand la réparation n’est plus pertinente, BsdEpower fournit un pack neuf ou reconditionné et le fait installer par un technicien habilité, mise en service comprise."
         dark
       >
         <div className="hero__actions">
