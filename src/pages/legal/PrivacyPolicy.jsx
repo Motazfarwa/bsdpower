@@ -5,7 +5,7 @@ export default function PrivacyPolicy() {
   return (
     <LegalPage
       title="Politique de confidentialité"
-      description="Données collectées par HYBRVOLT, finalités, durées de conservation, cookies et droits RGPD."
+      description="Données collectées par BsdEpower, finalités, durées de conservation, cookies et droits RGPD."
       path="/confidentialite/"
     >
       <h2>Responsable du traitement</h2>
@@ -31,7 +31,7 @@ export default function PrivacyPolicy() {
       <Facts rows={[['Demandes sans suite', null], ['Clients', null], ['Pièces comptables', null]]} />
 
       <h2>Destinataires</h2>
-      <p>Personnel habilité de HYBRVOLT et, le cas échéant, sous-traitants techniques (hébergement, messagerie) et partenaires d’installation intervenant pour votre demande. Liste à compléter. Aucune donnée n’est vendue.</p>
+      <p>Personnel habilité de BsdEpower et, le cas échéant, sous-traitants techniques (hébergement, messagerie) et partenaires d’installation intervenant pour votre demande. Liste à compléter. Aucune donnée n’est vendue.</p>
 
       <h2>Cookies</h2>
       <p>Les traceurs de mesure d’audience et de publicité ne sont déposés qu’après votre accord, recueilli par un bandeau de consentement. Vous pouvez retirer votre accord à tout moment.</p>
