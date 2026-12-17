@@ -249,7 +249,7 @@ export default function QuoteWizard({ preset }) {
             <div className={`fld${errs.rgpd ? ' bad' : ''}`}>
               <label className="check">
                 <input type="checkbox" checked={v.rgpd} onChange={(e) => set({ rgpd: e.target.checked })} aria-invalid={errs.rgpd ? true : undefined} />
-                <span>J’accepte que HYBRVOLT utilise ces informations pour traiter ma demande (<Link to="/confidentialite/">politique de confidentialité</Link>).</span>
+                <span>J’accepte que BsdEpower utilise ces informations pour traiter ma demande (<Link to="/confidentialite/">politique de confidentialité</Link>).</span>
               </label>
               {errs.rgpd && <span className="fld__err">{errs.rgpd}</span>}
             </div>
