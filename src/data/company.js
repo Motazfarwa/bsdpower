@@ -1,5 +1,5 @@
 /**
- * Informations HYBRVOLT.
+ * Informations BsdEpower.
  * Règle : toute donnée non confirmée vaut `null` → l'interface affiche « À renseigner ».
  */
 const envUrl = typeof import.meta !== 'undefined' && import.meta.env ? import.meta.env.VITE_SITE_URL : '';
