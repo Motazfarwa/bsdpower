@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router';
+import { Link, useNavigate } from 'react-router';
 import Fld from './Fld.jsx';
 import Glyph from '../ui/Glyph.jsx';
 import { Callout } from '../ui/Tbd.jsx';
@@ -108,9 +108,16 @@ export default function QuoteWizard({ preset }) {
     focusPanel();
   };
   const back = () => { setErrs({}); setStep((s) => s - 1); focusPanel(); };
+  const navigate = useNavigate();
   const submit = async () => {
     setState('sending');
     const r = await sendRequest('quote', v);
+    if (r.sent) {
+      navigate('/devis/merci/', {
+        state: { reference: `DEV-${String(r.id).padStart(5, '0')}`, firstName: v.nom.trim().split(' ')[0], need: labelOf(NEEDS, v.besoin), vehicle: `${vehicle} ${v.annee}`.trim() },
+      });
+      return;
+    }
     setRes(r);
     setState('done');
   };
@@ -123,14 +130,10 @@ export default function QuoteWizard({ preset }) {
     return (
       <div className="wizard__panel" ref={panel}>
         <div className="sent" role="status">
-          <span className="sent__badge"><Glyph name="check" size={28} /> Demande prête</span>
-          <p style={{ margin: 0 }}>Merci {v.nom.split(' ')[0]}. Demande : <strong>{labelOf(NEEDS, v.besoin)}</strong> pour <strong>{vehicle} {v.annee}</strong>.</p>
-          {!res?.sent && (
-            <Callout tone="tbd">
-              <p><strong>Démonstration :</strong> la demande est complète et valide, mais elle n’a été transmise à personne. L’envoi sera activé lors du raccordement au système de gestion des demandes.</p>
-            </Callout>
-          )}
-          <div><button type="button" className="btn btn--line btn--sm" onClick={() => { setV(START); setStep(0); setState('edit'); }}>Nouvelle demande</button></div>
+            <Callout tone="signal">
+            <p><strong>La demande n’a pas été envoyée.</strong> {res?.error}</p>
+          </Callout>
+          <div><button type="button" className="btn btn--signal btn--sm" onClick={() => setState('edit')}>Corriger et réessayer</button></div>
         </div>
       </div>
     );
