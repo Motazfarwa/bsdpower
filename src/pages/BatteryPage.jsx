@@ -171,12 +171,12 @@ export default function BatteryPage() {
             </label>
             <div className="config__price">
               <span>Prix TTC</span>
-              <strong className="num">{typeof offer.price === 'number' ? `${offer.price} €` : <Tbd>Tarif à renseigner</Tbd>}</strong>
+              <strong className="num">{typeof offer.price === 'number' ? `${offer.price} €` : <Tbd>Prix sur devis</Tbd>}</strong>
             </div>
             <div className="config__meta">
               <div><span>Garantie</span><Val v={offer.warranty} /></div>
               {sol === 'reparation' ? <div><span>Délai d’atelier</span><Val v={offer.leadTime} /></div> : <div><span>Disponibilité</span><Val v={offer.stock} /></div>}
-              {pose && <div><span>Installation</span><Val v={COMPANY.terms.installation}>Modalités à renseigner</Val></div>}
+              {pose && <div><span>Installation</span><Val v={COMPANY.terms.installation}>Précisées sur devis</Val></div>}
             </div>
             <Link className="btn btn--signal btn--full" to={quote} data-track="quote_cta">Obtenir mon devis</Link>
             <p style={{ margin: 0, fontSize: '0.8rem', color: 'var(--muted)' }}>Aucun engagement : la compatibilité est vérifiée avec vous avant toute commande.</p>
