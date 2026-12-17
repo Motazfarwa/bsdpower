@@ -24,7 +24,7 @@ export function Facts({ rows }) {
   return (
     <dl className="coords" style={{ marginBottom: '1.2em' }}>
       {rows.map(([k, v]) => (
-        <div key={k}><dt>{k}</dt><dd><Val v={v} /></dd></div>
+        <div key={k}><dt>{k}</dt><dd><Val v={v}>—</Val></dd></div>
       ))}
     </dl>
   );
