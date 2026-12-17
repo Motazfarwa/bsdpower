@@ -21,8 +21,8 @@ export default function Home() {
   return (
     <>
       <Meta
-        title="Batterie hybride : réparation, vente, remplacement – HYBRVOLT"
-        description="Batterie hybride à réparer ou à remplacer ? HYBRVOLT identifie le pack de votre Toyota, Lexus, Honda, Peugeot, DS ou Porsche et propose la bonne solution."
+        title="Batterie hybride : réparation, vente, remplacement – BsdEpower"
+        description="Batterie hybride à réparer ou à remplacer ? BsdEpower identifie le pack de votre Toyota, Lexus, Honda, Peugeot, DS ou Porsche et propose la bonne solution."
         path="/"
         schema={[ldBusiness(), ldWebsite(), ldFaq(HOME_FAQ)]}
       />
@@ -33,7 +33,7 @@ export default function Home() {
             <span className="kicker">Spécialiste batteries de traction</span>
             <h1 id="hero-h">Batterie hybride : <mark>réparer</mark> ou remplacer.</h1>
             <p className="hero__lead">
-              HYBRVOLT vend, répare et installe les batteries des véhicules hybrides partout en France. On commence par identifier votre pack, puis on choisit avec vous la
+              BsdEpower vend, répare et installe les batteries des véhicules hybrides partout en France. On commence par identifier votre pack, puis on choisit avec vous la
               solution la plus pertinente.
             </p>
             <div className="hero__actions">
