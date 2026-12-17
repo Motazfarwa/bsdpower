@@ -8,6 +8,7 @@ import Finder from './pages/Finder.jsx';
 import Repair from './pages/Repair.jsx';
 import Replacement from './pages/Replacement.jsx';
 import Diagnostic from './pages/Diagnostic.jsx';
+import Quote from './pages/Quote.jsx';
 import QuoteThanks from './pages/QuoteThanks.jsx';
 import Guides from './pages/Guides.jsx';
 import GuidePage from './pages/GuidePage.jsx';
