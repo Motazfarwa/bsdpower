@@ -1,5 +1,5 @@
 /**
- * Guides techniques HYBRVOLT : contenu éditorial original et général.
+ * Guides techniques BsdEpower : contenu éditorial original et général.
  * Aucun prix, garantie ou engagement commercial n'y est mentionné.
  * Blocs : ['h2', texte] | ['p', texte] | ['list', [items]] | ['alert', texte]
  */
