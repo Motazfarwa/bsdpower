@@ -75,7 +75,7 @@ export default function Repair() {
           <div>
             <span className="kicker">En pratique</span>
             <h2 id="practical-h">Organisation de la réparation</h2>
-            <p>Ces informations seront précisées par HYBRVOLT.</p>
+            <p>Ces informations seront précisées par BsdEpower.</p>
           </div>
           <dl className="coords">
             <div><dt>Acheminement de la batterie</dt><dd><Val v={t.repairLogistics} /></dd></div>
