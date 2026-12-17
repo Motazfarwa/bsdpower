@@ -36,7 +36,7 @@ export default function Finder() {
     <>
       <Meta
         title="Trouver la batterie hybride de mon véhicule"
-        description="Identifiez la batterie hybride de votre véhicule en 3 clics : constructeur, modèle, année. HYBRVOLT vérifie ensuite la référence exacte avant toute commande."
+        description="Identifiez la batterie hybride de votre véhicule en 3 clics : constructeur, modèle, année. BsdEpower vérifie ensuite la référence exacte avant toute commande."
         path="/trouver-ma-batterie/"
         schema={[ldTrail(TRAIL)]}
       />
