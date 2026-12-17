@@ -13,7 +13,7 @@ export default function Faq() {
     <>
       <Meta
         title="FAQ batterie hybride : réparation, compatibilité, installation"
-        description="Réparer ou remplacer une batterie hybride, reconditionnement, identification du pack, installation habilitée, garantie : les réponses de HYBRVOLT."
+        description="Réparer ou remplacer une batterie hybride, reconditionnement, identification du pack, installation habilitée, garantie : les réponses de BsdEpower."
         path="/faq/"
         schema={[ldTrail(TRAIL), ldFaq(FAQ)]}
       />
