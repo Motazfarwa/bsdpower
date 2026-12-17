@@ -179,21 +179,43 @@ textarea.ctl { min-height: 120px; resize: vertical; }
 .choices--grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); }
 
 /* ---------- Barre de recherche véhicule (horizontale) ---------- */
-.finder-bar { background: var(--graphite); color: var(--on-dark); }
+.finder-bar { background: var(--graphite); color: var(--on-dark); border-top: 3px solid var(--signal); }
 .finder-bar__inner {
   display: grid;
   grid-template-columns: auto repeat(3, minmax(0, 1fr)) auto;
   align-items: end;
-  gap: 14px;
-  padding-block: 22px;
+  gap: 16px 18px;
+  padding-block: 26px;
 }
-.finder-bar__title { align-self: center; font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size: 1.35rem; text-transform: uppercase; line-height: 1.05; color: #fff; }
-.finder-bar__title small { display: block; font-family: var(--mono); font-size: 0.7rem; font-weight: 500; letter-spacing: 0.06em; color: var(--on-dark-muted); }
-.finder-bar label { display: grid; gap: 6px; font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--on-dark-muted); }
-.finder-bar .ctl { background: var(--graphite-2); color: #fff; border-color: var(--line-dark); border-bottom-color: var(--signal); }
-.finder-bar select.ctl { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23ff5a1f' stroke-width='2'/%3E%3C/svg%3E"); }
-.finder-bar .ctl:focus { background-color: var(--graphite-3); }
-.finder-bar .btn { min-height: 50px; }
+.finder-bar__title { align-self: center; margin: 0; font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size: 1.45rem; text-transform: uppercase; line-height: 1.05; color: #fff; }
+.finder-bar__title small { display: block; margin-bottom: 4px; font-family: var(--mono); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; color: var(--signal); }
+.finder-bar label { display: grid; gap: 8px; font-family: var(--body); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.03em; color: #fff; }
+.finder-bar .ctl {
+  min-height: 52px;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background-color: var(--white);
+  color: var(--text);
+  font-family: var(--body);
+  font-size: 1rem;
+  font-weight: 500;
+}
+.finder-bar select.ctl {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2315171a' stroke-width='2'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+.finder-bar .ctl:hover:not(:disabled) { border-color: var(--signal-hover); }
+.finder-bar .ctl:focus { border-color: var(--signal); box-shadow: 0 0 0 3px rgb(255 90 31 / 0.35); }
+.finder-bar select.ctl:disabled {
+  background-color: var(--graphite-2);
+  border-color: var(--line-dark);
+  color: var(--on-dark-muted);
+  opacity: 1;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23a3aab4' stroke-width='2'/%3E%3C/svg%3E");
+}
+.finder-bar .btn { min-height: 52px; padding-inline: 26px; border-radius: 6px; font-weight: 800; }
+.finder-bar .btn[disabled] { opacity: 1; background: var(--graphite-3); color: var(--on-dark-muted); }
 .finder-result {
   display: flex;
   flex-wrap: wrap;
