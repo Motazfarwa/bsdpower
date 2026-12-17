@@ -111,7 +111,7 @@ export default function Header() {
       </div>
       <header className="bar">
         <div className="wrap">
-          <Link to="/" className="bar__logo" aria-label="HYBRVOLT – accueil"><Logo /></Link>
+          <Link to="/" className="bar__logo" aria-label="BsdEpower – accueil"><Logo /></Link>
           <nav aria-label="Navigation principale" style={{ height: '100%', marginLeft: 'auto', display: 'flex' }}>
             <ul className="menu">
               <li ref={megaRef}>
