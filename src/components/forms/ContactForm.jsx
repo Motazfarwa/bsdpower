@@ -40,9 +40,18 @@ export default function ContactForm() {
   if (state === 'done') {
     return (
       <div className="sent" role="status" style={{ padding: 0 }}>
-        <span className="sent__badge"><Glyph name="check" size={26} /> Message prêt</span>
-        {!res?.sent && <Callout tone="tbd"><p><strong>Démonstration :</strong> le message est valide mais n’a été transmis à personne.</p></Callout>}
-        <div><button type="button" className="btn btn--line btn--sm" onClick={() => { setV(START); setState('edit'); }}>Nouveau message</button></div>
+          {res?.sent ? (
+          <>
+            <span className="sent__badge"><Glyph name="check" size={26} /> Message envoyé</span>
+            <p style={{ margin: 0 }}>Merci, nous vous répondons très rapidement.</p>
+            <div><button type="button" className="btn btn--line btn--sm" onClick={() => { setV(START); setState('edit'); }}>Nouveau message</button></div>
+          </>
+        ) : (
+          <>
+            <Callout tone="signal"><p><strong>Le message n’a pas été envoyé.</strong> {res?.error}</p></Callout>
+            <div><button type="button" className="btn btn--signal btn--sm" onClick={() => setState('edit')}>Corriger et réessayer</button></div>
+          </>
+        )}
       </div>
     );
   }
