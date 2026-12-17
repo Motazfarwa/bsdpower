@@ -1,5 +1,5 @@
 /**
- * Services HYBRVOLT (confirmés par l'entreprise : vente, réparation/reconditionnement,
+ * Services BsdEpower (confirmés par l'entreprise : vente, réparation/reconditionnement,
  * remplacement/pose, aide à la compatibilité, devis et assistance).
  * Les modalités pratiques (tarifs, délais, zones) restent à renseigner dans company.js.
  */
