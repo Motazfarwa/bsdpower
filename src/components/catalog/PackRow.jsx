@@ -17,7 +17,7 @@ export function PackListHead() {
   );
 }
 
-/** Ligne « fiche technique » d'une batterie (présentation propre à HYBRVOLT). */
+/** Ligne « fiche technique » d'une batterie (présentation propre à BsdEpower). */
 export default function PackRow({ b, level = 3 }) {
   const H = `h${level}`;
   return (
