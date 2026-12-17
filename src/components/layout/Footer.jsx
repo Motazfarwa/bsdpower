@@ -36,9 +36,9 @@ export default function Footer() {
         <div>
           <h4>Contact</h4>
           <ul>
-            <li> {c.phone && <li><a href={`tel:${c.phone}`}>{c.phoneLabel || c.phone}</a></li>}
-            <li>{c.email && <li><a href={`mailto:${c.email}`}>{c.email}</a></li>}
-            <li> {c.workshop && <li>{`${c.workshop.street}, ${c.workshop.postalCode} ${c.workshop.city}`}</li>}
+            {c.phone && <li><a href={`tel:${c.phone}`}>{c.phoneLabel || c.phone}</a></li>}
+            {c.email && <li><a href={`mailto:${c.email}`}>{c.email}</a></li>}
+            {c.workshop && <li>{`${c.workshop.street}, ${c.workshop.postalCode} ${c.workshop.city}`}</li>}
             <li><Link to="/contact/">Nous écrire</Link></li>
             <li><Link to="/a-propos/">À propos</Link></li>
             <li><Link to="/faq/">FAQ</Link></li>
