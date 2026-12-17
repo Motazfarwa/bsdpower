@@ -66,8 +66,8 @@ export default function MakerPage() {
                     </th>
                     <td>{m.gen}</td>
                     <td className="num">{span(m.years)}</td>
-                    <td>{m.pack ? `${m.pack.chem}${m.pack.volts ? ` · ${m.pack.volts}` : ''}` : <Tbd>à identifier</Tbd>}</td>
-                    <td><Tbd /></td>
+                    <td>{m.pack ? `${m.pack.chem}${m.pack.volts ? ` · ${m.pack.volts}` : ''}` : <Tbd>Selon version</Tbd>}</td>
+                    <td><Tbd>Sur devis</Tbd></td>
                     <td style={{ textAlign: 'right', whiteSpace: 'nowrap' }}>
                       {m.pack ? (
                         <Link className="arrow-link" to={`/batteries-hybrides/${slug}/${m.slug}/`}>Fiche <Glyph name="arrow" size={14} /></Link>
