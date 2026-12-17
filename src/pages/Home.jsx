@@ -4,6 +4,7 @@ import { ldBusiness, ldWebsite, ldFaq } from '../seo/ld.js';
 import Glyph from '../components/ui/Glyph.jsx';
 import QA from '../components/ui/QA.jsx';
 import QuoteStrip from '../components/ui/QuoteStrip.jsx';
+import TrustReviews from '../components/home/TrustReviews.jsx';
 import HeroArt from '../components/home/HeroArt.jsx';
 import NeedTiles from '../components/home/NeedTiles.jsx';
 import SymptomChecker from '../components/home/SymptomChecker.jsx';
@@ -139,7 +140,7 @@ export default function Home() {
           <p style={{ marginTop: 24 }}><Link className="arrow-link" to="/faq/">Toutes les questions <Glyph name="arrow" size={16} /></Link></p>
         </div>
       </section>
-
+      <TrustReviews />
       <QuoteStrip />
     </>
   );
