@@ -14,7 +14,7 @@ export default function Diagnostic() {
     <>
       <Meta
         title="Diagnostic de batterie hybride : testez vos symptômes"
-        description="Voyant du système hybride, surconsommation, perte de puissance ? Évaluez vos symptômes en 30 secondes puis demandez un diagnostic de batterie hybride HYBRVOLT."
+        description="Voyant du système hybride, surconsommation, perte de puissance ? Évaluez vos symptômes en 30 secondes puis demandez un diagnostic de batterie hybride BsdEpower."
         path="/diagnostic-batterie-hybride/"
         schema={[ldTrail(TRAIL), ldService('Diagnostic de batterie hybride', 'Lecture des codes défaut et mesure des modules pour déterminer si la batterie de traction doit être réparée ou remplacée.', '/diagnostic-batterie-hybride/')]}
       />
