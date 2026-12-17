@@ -1,4 +1,4 @@
-/** Icônes HYBRVOLT : trait carré 2px, angles vifs (style « signalétique d'atelier »). */
+/** Icônes BsdEpower : trait carré 2px, angles vifs (style « signalétique d'atelier »). */
 const G = {
   wrench: <path d="M15 4a5 5 0 0 0-4.6 6.9L4 17.3V20h2.7l6.4-6.4A5 5 0 0 0 20 9l-3 3-3-1-1-3 3-3a5 5 0 0 0-1-.9z" />,
   swap: <><path d="M4 8h14l-4-4" /><path d="M20 16H6l4 4" /></>,
