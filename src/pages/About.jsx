@@ -19,16 +19,16 @@ export default function About() {
   return (
     <>
       <Meta
-        title="À propos de HYBRVOLT, atelier batteries hybrides"
-        description="HYBRVOLT vend, répare et remplace les batteries de véhicules hybrides en France. Notre approche : mesurer, réparer si possible, intervenir en sécurité."
+        title="À propos de BsdEpower, atelier batteries hybrides"
+        description="BsdEpower vend, répare et remplace les batteries de véhicules hybrides en France. Notre approche : mesurer, réparer si possible, intervenir en sécurité."
         path="/a-propos/"
         schema={[ldTrail(TRAIL), ldBusiness()]}
       />
       <PageHead
         trail={TRAIL}
         kicker="L’entreprise"
-        title="HYBRVOLT, l’atelier des batteries hybrides"
-        intro="Vendre, réparer, remplacer : HYBRVOLT réunit les trois métiers de la batterie de traction pour proposer à chaque conducteur la solution la plus juste pour son véhicule."
+        title="BsdEpower, l’atelier des batteries hybrides"
+        intro="Vendre, réparer, remplacer : BsdEpower réunit les trois métiers de la batterie de traction pour proposer à chaque conducteur la solution la plus juste pour son véhicule."
         dark
       />
 
@@ -60,7 +60,7 @@ export default function About() {
         <div className="wrap" style={{ maxWidth: 900 }}>
           <span className="kicker">L’équipe</span>
           <h2 id="team-h">Qui sommes-nous ?</h2>
-          <Callout tone="tbd"><p>Section à compléter par HYBRVOLT : histoire, équipe, implantation de l’atelier, habilitations et certifications. Rien n’a été inventé ici.</p></Callout>
+          <Callout tone="tbd"><p>Section à compléter par BsdEpower : histoire, équipe, implantation de l’atelier, habilitations et certifications. Rien n’a été inventé ici.</p></Callout>
         </div>
       </section>
 
