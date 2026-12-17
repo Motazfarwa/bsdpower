@@ -13,15 +13,15 @@ export default function Contact() {
   return (
     <>
       <Meta
-        title="Contacter HYBRVOLT"
-        description="Une question technique, une compatibilité de batterie hybride, le suivi d’une demande ? Écrivez à HYBRVOLT."
+        title="Contacter BsdEpower"
+        description="Une question technique, une compatibilité de batterie hybride, le suivi d’une demande ? Écrivez à BsdEpower."
         path="/contact/"
         schema={[ldTrail(TRAIL)]}
       />
       <PageHead trail={TRAIL} title="Contact" intro={<>Pour un prix ou une intervention, le <Link to="/devis/">formulaire de devis</Link> est plus rapide : il réunit toutes les informations utiles.</>} />
       <div className="wrap contact">
         <section aria-labelledby="cf-h">
-          <h2 id="cf-h" style={{ fontSize: '1.9rem' }}>Écrire à HYBRVOLT</h2>
+          <h2 id="cf-h" style={{ fontSize: '1.9rem' }}>Écrire à BsdEpower</h2>
           <ContactForm />
         </section>
         <aside aria-labelledby="co-h">
