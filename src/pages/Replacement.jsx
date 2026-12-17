@@ -64,7 +64,7 @@ export default function Replacement() {
             <div><dt>Lieu d’installation</dt><dd><Val v={t.installation} /></dd></div>
             <div><dt>Reprise de l’ancienne batterie</dt><dd><Val v={t.coreReturn} /></dd></div>
             <div><dt>Livraison du pack</dt><dd><Val v={t.shipping} /></dd></div>
-            <div><dt>Tarif de pose</dt><dd><Val v={null}>Sur devis · grille à renseigner</Val></dd></div>
+            <div><dt>Tarif de pose</dt><dd><Val v={null}>Sur devis</Val></dd></div>
           </dl>
         </div>
       </section>
