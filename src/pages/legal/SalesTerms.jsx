@@ -7,11 +7,11 @@ export default function SalesTerms() {
     <LegalPage
       title="Conditions générales de vente et de prestation"
       metaTitle="CGV : vente, réparation et installation"
-      description="Conditions générales HYBRVOLT : vente de batteries hybrides, réparation, installation, prix, paiement, livraison, rétractation et garanties."
+      description="Conditions générales BsdEpower : vente de batteries hybrides, réparation, installation, prix, paiement, livraison, rétractation et garanties."
       path="/cgv/"
     >
       <h2>1. Champ d’application</h2>
-      <p>Ces conditions s’appliquent à la vente de batteries hybrides et aux prestations de réparation, de diagnostic et d’installation réalisées par HYBRVOLT.</p>
+      <p>Ces conditions s’appliquent à la vente de batteries hybrides et aux prestations de réparation, de diagnostic et d’installation réalisées par BsdEpower.</p>
       <Facts rows={[['Prestataire', COMPANY.legal.companyName], ['SIREN', COMPANY.legal.siren], ['Siège', COMPANY.legal.headOffice]]} />
 
       <h2>2. Identification de la pièce</h2>
