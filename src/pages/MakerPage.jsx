@@ -34,7 +34,7 @@ export default function MakerPage() {
     <>
       <Meta
         title={`Batterie hybride ${maker.name} : réparation et remplacement`}
-        description={`Batterie hybride ${maker.name} (${names}) : réparation de votre pack, batterie neuve ou reconditionnée, installation. Devis HYBRVOLT.`}
+        description={`Batterie hybride ${maker.name} (${names}) : réparation de votre pack, batterie neuve ou reconditionnée, installation. Devis BsdEpower.`}
         path={`/batteries-hybrides/${slug}/`}
         schema={[ldTrail(trail), ldFaq(faqs)]}
       />
