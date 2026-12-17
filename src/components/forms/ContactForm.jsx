@@ -72,7 +72,7 @@ export default function ContactForm() {
       <div className={`fld${errs.rgpd ? ' bad' : ''}`}>
         <label className="check">
           <input type="checkbox" checked={v.rgpd} onChange={(e) => setV({ ...v, rgpd: e.target.checked })} aria-invalid={errs.rgpd ? true : undefined} />
-          <span>J’accepte que HYBRVOLT utilise ces informations pour me répondre (<Link to="/confidentialite/">confidentialité</Link>).</span>
+          <span>J’accepte que BsdEpower utilise ces informations pour me répondre (<Link to="/confidentialite/">confidentialité</Link>).</span>
         </label>
         {errs.rgpd && <span className="fld__err">{errs.rgpd}</span>}
       </div>
