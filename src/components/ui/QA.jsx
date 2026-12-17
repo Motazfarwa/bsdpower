@@ -13,7 +13,6 @@ export default function QA({ items, level = 3 }) {
           </summary>
           <div className="qa__a">
             <p>{f.a}</p>
-            {f.tbd && <Tbd>Réponse définitive à renseigner</Tbd>}
           </div>
         </details>
       ))}
