@@ -41,14 +41,14 @@ export default function Catalog() {
     <>
       <Meta
         title="Batteries hybrides : catalogue par constructeur et modèle"
-        description="Catalogue HYBRVOLT des batteries hybrides Toyota, Lexus, Honda, Peugeot, Citroën / DS et Porsche : technologie, tension, années. Achat, réparation ou remplacement."
+        description="Catalogue BsdEpower des batteries hybrides Toyota, Lexus, Honda, Peugeot, Citroën / DS et Porsche : technologie, tension, années. Achat, réparation ou remplacement."
         path="/batteries-hybrides/"
         schema={[
           ldTrail(TRAIL),
           {
             '@context': 'https://schema.org',
             '@type': 'ItemList',
-            name: 'Batteries hybrides HYBRVOLT',
+            name: 'Batteries hybrides BsdEpower',
             numberOfItems: BATTERIES.length,
             itemListElement: BATTERIES.map((b, i) => ({ '@type': 'ListItem', position: i + 1, name: b.title, url: COMPANY.url + b.url })),
           },
