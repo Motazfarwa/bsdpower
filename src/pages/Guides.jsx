@@ -12,7 +12,7 @@ export default function Guides() {
     <>
       <Meta
         title="Guides batterie hybride : réparation, diagnostic, entretien"
-        description="Guides techniques HYBRVOLT : réparer ou remplacer une batterie hybride, reconditionnement, voyant du système hybride, entretien, NiMH ou lithium-ion."
+        description="Guides techniques BsdEpower : réparer ou remplacer une batterie hybride, reconditionnement, voyant du système hybride, entretien, NiMH ou lithium-ion."
         path="/guides/"
         schema={[ldTrail(TRAIL)]}
       />
