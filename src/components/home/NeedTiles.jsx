@@ -28,7 +28,7 @@ const NEEDS = [
   },
 ];
 
-/** Trois entrées par besoin : le parcours HYBRVOLT commence par ce que le client veut faire. */
+/** Trois entrées par besoin : le parcours BsdEpower commence par ce que le client veut faire. */
 export default function NeedTiles() {
   return (
     <div className="needs">
