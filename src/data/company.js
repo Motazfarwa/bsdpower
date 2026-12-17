@@ -42,4 +42,4 @@ export const COMPANY = {
   },
 };
 
-export const TBD = 'À renseigner';
+export const TBD = 'Précisé sur devis';
