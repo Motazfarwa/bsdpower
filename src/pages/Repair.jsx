@@ -81,7 +81,7 @@ export default function Repair() {
             <div><dt>Acheminement de la batterie</dt><dd><Val v={t.repairLogistics} /></dd></div>
             <div><dt>Délai d’atelier</dt><dd><Val v={t.repairLeadTime} /></dd></div>
             <div><dt>Garantie après réparation</dt><dd><Val v={null} /></dd></div>
-            <div><dt>Tarif</dt><dd><Val v={null}>Sur devis · grille à renseigner</Val></dd></div>
+            <div><dt>Tarif</dt><dd><Val v={null}>Sur devis</Val></dd></div>
           </dl>
         </div>
       </section>
