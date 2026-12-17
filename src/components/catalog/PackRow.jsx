@@ -31,7 +31,7 @@ export default function PackRow({ b, level = 3 }) {
       </div>
       <div className="pack-row__cell pack-row__cell--keep num"><span>Années</span>{span(b.years)} · {b.pack.chem.split(' ')[0]}</div>
       <div className="pack-row__cell"><span>Technologie</span>{b.pack.chem}</div>
-      <div className="pack-row__cell num"><span>Tension</span><Val v={b.pack.volts}>à confirmer</Val></div>
+      <div className="pack-row__cell num"><span>Tension</span><Val v={b.pack.volts}>Selon version</Val></div>
       <span className="pack-row__go"><b>Voir la fiche</b> <Glyph name="arrow" size={18} /></span>
     </article>
   );
