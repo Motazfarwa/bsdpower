@@ -3,7 +3,7 @@ import { ldTrail } from '../../seo/ld.js';
 import PageHead from '../../components/ui/PageHead.jsx';
 import { Callout, Val } from '../../components/ui/Tbd.jsx';
 
-/** Gabarit commun aux pages légales HYBRVOLT. */
+/** Gabarit commun aux pages légales BsdEpower. */
 export default function LegalPage({ title, metaTitle, description, path, children }) {
   const trail = [['Accueil', '/'], [title, path]];
   return (
@@ -12,7 +12,7 @@ export default function LegalPage({ title, metaTitle, description, path, childre
       <PageHead trail={trail} title={title} />
       <div className="wrap legal">
         <Callout tone="tbd">
-          <p>Modèle à compléter avec les informations de HYBRVOLT et à faire valider par un professionnel du droit avant publication.</p>
+          <p>Modèle à compléter avec les informations de BsdEpower et à faire valider par un professionnel du droit avant publication.</p>
         </Callout>
         {children}
       </div>
