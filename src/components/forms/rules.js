@@ -1,4 +1,4 @@
-/** Validation des formulaires HYBRVOLT (messages en français). */
+/** Validation des formulaires BsdEpower (messages en français). */
 const RX = {
   tel: /^(?:(?:\+|00)33[\s.-]?|0)[1-9](?:[\s.-]?\d{2}){4}$/,
   mail: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/,
