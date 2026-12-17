@@ -17,7 +17,7 @@ export default function Quote() {
     <>
       <Meta
         title="Devis batterie hybride : achat, réparation, remplacement"
-        description="Demandez votre devis HYBRVOLT en 4 étapes : besoin, véhicule, coordonnées, récapitulatif. Achat de batterie hybride, réparation, remplacement avec installation."
+        description="Demandez votre devis BsdEpower en 4 étapes : besoin, véhicule, coordonnées, récapitulatif. Achat de batterie hybride, réparation, remplacement avec installation."
         path="/devis/"
         schema={[ldTrail(TRAIL)]}
       />
