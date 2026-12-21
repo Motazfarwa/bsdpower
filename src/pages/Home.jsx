@@ -14,6 +14,7 @@ import { REPAIR_STEPS } from '../data/services.js';
 import { GUIDES } from '../data/guides.js';
 import { BATTERIES, MAKERS } from '../data/fleet.js';
 import { faqPick } from '../data/faq.js';
+import { COMPANY } from '../data/company.js';
 
 const HOME_FAQ = faqPick('reparer-ou-remplacer', 'reconditionnement', 'identifier', 'habilitation', 'zones');
 
@@ -38,7 +39,7 @@ export default function Home() {
             </p>
             <div className="hero__actions">
               <Link className="btn btn--signal" to="/devis/">Demander un devis <Glyph name="arrow" size={18} /></Link>
-              <Link className="btn btn--line" to="/diagnostic-batterie-hybride/">Tester mes symptômes</Link>
+              <a className="btn btn--line" href={`tel:${COMPANY.contact.phone}`} data-track="call_click"><Glyph name="phone" size={18} /> {COMPANY.contact.phoneLabel}</a>
             </div>
             <ul className="hero__facts">
               <li className="spec-chip spec-chip--hot">{MAKERS.length} constructeurs</li>
