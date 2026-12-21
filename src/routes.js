@@ -13,6 +13,7 @@ export function allRoutes() {
     ['/remplacement-batterie-hybride/', 0.9],
     ['/diagnostic-batterie-hybride/', 0.7],
     ['/devis/', 0.7],
+    ['/devis/merci/', 0.1],
     ['/guides/', 0.6],
     ...GUIDES.map((g) => [`/guides/${g.slug}/`, 0.6, g.date]),
     ['/faq/', 0.6],
