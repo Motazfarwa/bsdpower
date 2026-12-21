@@ -34,7 +34,6 @@ const STEPS = [
       modele: [need('Choisissez le modèle.')],
       modeleAutre: [(v, a) => (a.modele === OTHER && !String(v).trim() ? 'Précisez le véhicule.' : '')],
       annee: [need('Indiquez l’année du véhicule.'), year],
-      vin: [vin],
       km: [km],
     },
   },
@@ -205,8 +204,8 @@ export default function QuoteWizard({ preset }) {
               </Fld>
             )}
             <div className="form-row">
-              <Fld label="Numéro VIN" optional hint="Case E de la carte grise, 17 caractères." error={errs.vin}>
-                <input className="ctl mono" maxLength={20} autoComplete="off" style={{ textTransform: 'uppercase' }} {...bind('vin')} />
+              <Fld label="Numéro VIN" optional hint="Case E de la carte grise." error={errs.vin}>
+                <input className="ctl mono" maxLength={32} autoComplete="off" style={{ textTransform: 'uppercase' }} {...bind('vin')} />
               </Fld>
               <Fld label="Référence de la batterie" optional hint="Sur l’étiquette du pack, si visible.">
                 <input className="ctl mono" autoComplete="off" {...bind('reference')} />
