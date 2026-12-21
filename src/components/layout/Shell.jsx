@@ -2,6 +2,7 @@ import { useEffect } from 'react';
 import { Outlet, Link, useLocation } from 'react-router';
 import Header from './Header.jsx';
 import Footer from './Footer.jsx';
+import CookieBanner from '../ui/CookieBanner.jsx';
 import Glyph from '../ui/Glyph.jsx';
 
 function ScrollTop() {
@@ -25,6 +26,7 @@ export default function Shell() {
         <Outlet />
       </main>
       <Footer />
+      <CookieBanner />
       {pathname !== '/devis/' && (
         <Link className="fab" to="/devis/">
           <Glyph name="bolt" size={18} /> Devis
