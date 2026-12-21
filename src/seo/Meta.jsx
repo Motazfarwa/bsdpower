@@ -18,7 +18,7 @@ export function composeMeta({ title, description, path, type = 'website', noinde
     title: full,
     tags: [
       ['name', 'description', description],
-      ['name', 'robots', noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'],
+      ['name', 'robots', noindex ? 'noindex, nofollow' : 'index, follow, max-image-preview:large'],
       ['property', 'og:site_name', COMPANY.name],
       ['property', 'og:locale', 'fr_FR'],
       ['property', 'og:type', type],
