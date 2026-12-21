@@ -28,10 +28,10 @@ export default function PrivacyPolicy() {
       </ul>
 
       <h2>Durées de conservation</h2>
-      <Facts rows={[['Demandes sans suite', null], ['Clients', null], ['Pièces comptables', null]]} />
+      <Facts rows={[['Demandes sans suite', '3 ans après le dernier contact'], ['Clients', 'Durée de la relation commerciale, puis 3 ans'], ['Pièces comptables', '10 ans']]} />
 
       <h2>Destinataires</h2>
-      <p>Personnel habilité de BsdEpower et, le cas échéant, sous-traitants techniques (hébergement, messagerie) et partenaires d’installation intervenant pour votre demande. Liste à compléter. Aucune donnée n’est vendue.</p>
+      <p>Personnel habilité de BsdEpower et, le cas échéant, sous-traitants techniques (hébergement, messagerie) et partenaires d’installation intervenant pour votre demande. Aucune donnée n’est vendue.</p>
 
       <h2>Cookies</h2>
       <p>Les traceurs de mesure d’audience et de publicité ne sont déposés qu’après votre accord, recueilli par un bandeau de consentement. Vous pouvez retirer votre accord à tout moment.</p>
