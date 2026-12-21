@@ -100,15 +100,6 @@ export default function Header() {
 
   return (
     <>
-      <div className="util">
-        <div className="wrap">
-          <div className="util__left">
-            <span><Glyph name="bolt" size={14} /> Vente · Réparation · Remplacement</span>
-            <span>Batteries hybrides · France entière</span>
-          </div>
-          {phone ? <a href={`tel:${phone}`} data-track="call_click">{phoneLabel || phone}</a> : <Link to="/devis/">Devis en ligne →</Link>}
-        </div>
-      </div>
       <header className="bar">
         <div className="wrap">
           <Link to="/" className="bar__logo" aria-label="BsdEpower – accueil"><Logo /></Link>
