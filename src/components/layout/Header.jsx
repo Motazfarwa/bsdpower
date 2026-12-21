@@ -116,7 +116,6 @@ export default function Header() {
               ))}
             </ul>
           </nav>
-          <Link className="btn btn--signal btn--sm bar__cta" to="/devis/">Devis</Link>
           <button type="button" className="burger" aria-label="Ouvrir le menu" aria-expanded={drawer} onClick={() => setDrawer(true)}>
             <Glyph name="menu" size={22} />
           </button>
