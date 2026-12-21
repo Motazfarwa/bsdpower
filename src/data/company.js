@@ -11,9 +11,9 @@ export const COMPANY = {
   area: 'France métropolitaine',
 
   contact: {
-    phone: null, // format international, ex. '+33…'
-    phoneLabel: null,
-    email: null,
+    phone: '+33259509360',
+    phoneLabel: '02 59 50 93 60',
+    email: 'bsdepower@gmail.com',
     workshop: null, // { street, postalCode, city } – atelier de réparation
     hours: null,
   },
