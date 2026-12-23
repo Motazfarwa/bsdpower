@@ -112,9 +112,11 @@ export default function QuoteWizard({ preset }) {
     setState('sending');
     const r = await sendRequest('quote', v);
     if (r.sent) {
-      navigate('/devis/merci/', {
-        state: { reference: `DEV-${String(r.id).padStart(5, '0')}`, firstName: v.nom.trim().split(' ')[0], need: labelOf(NEEDS, v.besoin), vehicle: `${vehicle} ${v.annee}`.trim() },
-      });
+     const reference = `DEV-${String(r.id).padStart(5, '0')}`;
+      try {
+        sessionStorage.setItem('thanks', JSON.stringify({ reference, firstName: v.nom.trim().split(' ')[0], need: labelOf(NEEDS, v.besoin), vehicle: `${vehicle} ${v.annee}`.trim() }));
+      } catch { /* stockage bloqué : la page affichera quand même la référence */ }
+      window.location.assign('/devis/merci/?ref=' + encodeURIComponent(reference));
       return;
     }
     setRes(r);
