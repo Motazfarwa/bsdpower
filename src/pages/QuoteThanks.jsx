@@ -33,7 +33,11 @@ const CSS = `
 `;
 
 export default function QuoteThanks() {
-  const { state } = useLocation();
+  const location = useLocation();
+  const ref = new URLSearchParams(location.search).get('ref');
+  let saved = null;
+  try { saved = JSON.parse(sessionStorage.getItem('thanks') || 'null'); } catch { /* page pré-rendue ou stockage bloqué */ }
+  const state = { ...(saved && (!ref || saved.reference === ref) ? saved : {}), ...(location.state || {}), ...(ref ? { reference: ref } : {}) };
   const date = new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
 
   return (
