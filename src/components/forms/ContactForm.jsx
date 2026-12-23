@@ -6,7 +6,7 @@ import { Callout } from '../ui/Tbd.jsx';
 import { check, need, min, tel, mail, ticked } from './rules.js';
 import { sendRequest } from '../../lib/leads.js';
 
-const START = { nom: '', email: '', tel: '', objet: 'Question technique', message: '', rgpd: false };
+const START = { nom: '', email: '', tel: '', cp: '', objet: 'Question technique', message: '', rgpd: false };
 const SCHEMA = {
   nom: [need('Indiquez votre nom.'), min(2, 'Nom trop court.')],
   email: [need('Indiquez votre e-mail.'), mail],
@@ -68,6 +68,7 @@ export default function ContactForm() {
           <select className="ctl" {...bind('objet')}>{SUBJECTS.map((s) => <option key={s}>{s}</option>)}</select>
         </Fld>
       </div>
+            <Fld label="Code postal" optional><input className="ctl num" inputMode="numeric" autoComplete="postal-code" {...bind('cp')} /></Fld>
       <Fld label="Message" error={errs.message}><textarea className="ctl" {...bind('message')} /></Fld>
       <div className={`fld${errs.rgpd ? ' bad' : ''}`}>
         <label className="check">
