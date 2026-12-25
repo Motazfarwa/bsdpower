@@ -13,7 +13,7 @@ export function composeMeta({ title, description, path, type = 'website', noinde
   const suffixed = `${title} – ${COMPANY.name}`;
   const full = path === '/' || suffixed.length > 65 ? title : suffixed;
   const url = COMPANY.url + path;
-  const image = `${COMPANY.url}/hybrvolt-share.png`;
+  const image = `${COMPANY.url}/bsdepower-share.png`;
   return {
     title: full,
     tags: [
