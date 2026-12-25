@@ -11,7 +11,7 @@ export function ldBusiness() {
     name: COMPANY.name,
     url: COMPANY.url,
     logo: u('/hybrvolt-mark.svg'),
-    image: u('/hybrvolt-share.png'),
+    image: u('/bsdepower-share.png'),
     areaServed: { '@type': 'Country', name: 'France' },
     makesOffer: [
       'Vente de batteries hybrides',
@@ -68,7 +68,7 @@ export function ldBattery(b) {
     '@type': 'Product',
     name: b.title,
     description: `Batterie de traction ${b.pack.chem} pour ${b.makerName} ${b.model} (${b.gen}, ${b.years[0]}–${b.years[1]}) : vente, réparation ou remplacement.`,
-    image: u('/hybrvolt-share.png'),
+    image: u('/bsdepower-share.png'),
     brand: { '@type': 'Brand', name: COMPANY.name },
     category: 'Batterie de traction pour véhicule hybride',
   };
@@ -101,7 +101,7 @@ export function ldArticle(g) {
     datePublished: g.date,
     dateModified: g.date,
     inLanguage: 'fr-FR',
-    image: u('/hybrvolt-share.png'),
+    image: u('/bsdepower-share.png'),
     author: { '@id': u('/#entreprise') },
     publisher: { '@id': u('/#entreprise') },
     mainEntityOfPage: u(`/guides/${g.slug}/`),
