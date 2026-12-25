@@ -174,7 +174,7 @@ export default function BatteryPage() {
               <strong className="num">{typeof offer.price === 'number' ? `${offer.price} €` : <Tbd>Prix sur devis</Tbd>}</strong>
             </div>
             <div className="config__meta">
-              <div><span>Garantie</span><Val v={offer.warranty} /></div>
+              <div><span>Garantie</span><Val v={offer.warranty ?? COMPANY.terms.warranty} /></div>
               {sol === 'reparation' ? <div><span>Délai d’atelier</span><Val v={offer.leadTime} /></div> : <div><span>Disponibilité</span><Val v={offer.stock} /></div>}
               {pose && <div><span>Installation</span><Val v={COMPANY.terms.installation}>Précisées sur devis</Val></div>}
             </div>
