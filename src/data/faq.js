@@ -43,9 +43,8 @@ export const FAQ = [
   {
     id: 'garantie',
     topic: 'Garantie',
-    tbd: true,
     q: 'Quelle garantie pour une batterie neuve, reconditionnée ou réparée ?',
-    a: 'Les durées et conditions de garantie de chaque solution seront publiées ici et sur chaque fiche batterie.',
+    a: "Garantie de 12 à 24 mois selon la batterie et l'intervention. La durée exacte figure sur votre devis.",
   },
   {
     id: 'delais',
