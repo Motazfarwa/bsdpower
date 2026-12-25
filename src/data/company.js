@@ -26,6 +26,7 @@ export const COMPANY = {
     payment: null,
     coreReturn: null, // reprise / consigne de l'ancienne batterie
     repairLeadTime: null,
+    warranty: "12 à 24 mois selon la batterie et l'intervention",
   },
 
   legal: {
