@@ -32,7 +32,7 @@ export default function Home() {
         <div className="wrap hero__grid">
           <div>
             <span className="kicker">Spécialiste batteries de traction</span>
-            <h1 id="hero-h">Batterie hybride : <mark>réparer</mark> ou remplacer.</h1>
+            <h1 id="hero-h">Batterie hybride : <span className="hero-accent">réparer</span> ou remplacer.</h1>
             <p className="hero__lead">
               BsdEpower vend, répare et installe les batteries des véhicules hybrides partout en France. On commence par identifier votre pack, puis on choisit avec vous la
               solution la plus pertinente.
