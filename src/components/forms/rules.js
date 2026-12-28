@@ -1,4 +1,5 @@
 /** Validation des formulaires BsdEpower (messages en français). */
+import { isValidPhone } from './PhoneInput.jsx';
 const RX = {
   tel: /^(?:(?:\+|00)33[\s.-]?|0)[1-9](?:[\s.-]?\d{2}){4}$/,
   mail: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/,
@@ -8,7 +9,7 @@ const RX = {
 
 export const need = (msg) => (v) => (String(v ?? '').trim() ? '' : msg);
 export const min = (n, msg) => (v) => (!v || String(v).trim().length >= n ? '' : msg);
-export const tel = (v) => (!v || RX.tel.test(v.trim()) ? '' : 'Numéro français invalide (ex. 06 12 34 56 78).');
+export const tel = (v) => (isValidPhone(v) ? '' : 'Numéro invalide : vérifiez l’indicatif et le numéro.');
 export const mail = (v) => (!v || RX.mail.test(v.trim()) ? '' : 'Adresse e-mail invalide.');
 export const vin = (v) => (!v || RX.vin.test(v.replace(/\s/g, '')) ? '' : 'Le VIN compte 17 caractères (sans I, O ni Q).');
 export const cp = (v) => (!v || RX.cp.test(v.trim()) ? '' : 'Code postal à 5 chiffres.');
