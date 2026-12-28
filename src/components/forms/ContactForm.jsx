@@ -4,6 +4,7 @@ import Fld from './Fld.jsx';
 import Glyph from '../ui/Glyph.jsx';
 import { Callout } from '../ui/Tbd.jsx';
 import { check, need, min, tel, mail, ticked } from './rules.js';
+import PhoneInput from './PhoneInput.jsx';
 import { sendRequest } from '../../lib/leads.js';
 
 const START = { nom: '', email: '', tel: '', cp: '', objet: 'Question technique', message: '', rgpd: false };
@@ -63,7 +64,7 @@ export default function ContactForm() {
         <Fld label="E-mail" error={errs.email}><input className="ctl" type="email" autoComplete="email" {...bind('email')} /></Fld>
       </div>
       <div className="form-row">
-        <Fld label="Téléphone" optional error={errs.tel}><input className="ctl" type="tel" autoComplete="tel" {...bind('tel')} /></Fld>
+        <Fld label="Téléphone" optional error={errs.tel}><PhoneInput className="ctl" {...bind('tel')} /></Fld>
         <Fld label="Objet">
           <select className="ctl" {...bind('objet')}>{SUBJECTS.map((s) => <option key={s}>{s}</option>)}</select>
         </Fld>
