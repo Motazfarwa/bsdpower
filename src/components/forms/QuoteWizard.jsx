@@ -4,6 +4,7 @@ import Fld from './Fld.jsx';
 import Glyph from '../ui/Glyph.jsx';
 import { Callout } from '../ui/Tbd.jsx';
 import { check, need, min, tel, mail, vin, cp, year, km, ticked } from './rules.js';
+import PhoneInput from './PhoneInput.jsx';
 import { MAKERS, span } from '../../data/fleet.js';
 import { SYMPTOMS } from '../../data/symptoms.js';
 import { sendRequest } from '../../lib/leads.js';
@@ -236,7 +237,7 @@ export default function QuoteWizard({ preset }) {
           <>
             <div className="form-row">
               <Fld label="Nom et prénom" error={errs.nom}><input className="ctl" autoComplete="name" {...bind('nom')} /></Fld>
-              <Fld label="Téléphone" error={errs.tel}><input className="ctl" type="tel" autoComplete="tel" inputMode="tel" placeholder="06 12 34 56 78" {...bind('tel')} /></Fld>
+              <Fld label="Téléphone" error={errs.tel}><PhoneInput className="ctl" {...bind('tel')} /></Fld>
             </div>
             <div className="form-row">
               <Fld label="E-mail" error={errs.email}><input className="ctl" type="email" autoComplete="email" {...bind('email')} /></Fld>
